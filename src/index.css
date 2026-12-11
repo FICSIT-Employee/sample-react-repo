@@ -219,6 +219,40 @@ h2 {
   text-decoration: line-through;
 }
 
+.fixtures {
+  grid-column: 1 / -1;
+}
+
+.field {
+  display: grid;
+  gap: 8px;
+}
+
+.field label {
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.html-preview {
+  margin-top: 12px;
+  padding: 12px 14px;
+  border: 1px dashed var(--line);
+  border-radius: 12px;
+  min-height: 1.5em;
+  overflow-wrap: anywhere;
+}
+
+.fetch-row {
+  align-items: center;
+  margin-top: 16px;
+}
+
+.fetch-status {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
 @media (max-width: 800px) {
   .page {
     width: min(1040px, calc(100% - 24px));
